@@ -1,0 +1,14 @@
+{
+  "subsets": {
+    "Lug_Uga": {
+      "char_R1": 0.5728,
+      "dense_native_R1": 0.4969,
+      "dense_pivot_R1": 0.6433,
+      "chosen_variant": "pivot",
+      "source": "dense",
+      "dense_gain_over_char": 0.0705
+    }
+  },
+  "adopt_min_gain": 0.005,
+  "adopt_max_drop": 0.01
+}

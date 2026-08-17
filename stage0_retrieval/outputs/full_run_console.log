@@ -1,0 +1,92 @@
+[11:56:21] retrieval fitted: Aka_Gha (train 4455, val 1114)
+[11:56:23] retrieval fitted: Eng_Eth (train 3915, val 564)
+[11:56:28] retrieval fitted: Eng_Gha (train 4443, val 1104)
+[11:56:28] retrieval fitted: Eng_Ken (train 2080, val 390)
+[11:56:35] retrieval fitted: Eng_Uga (train 7624, val 1688)
+[11:56:37] retrieval fitted: Lug_Uga (train 3383, val 846)
+[11:56:38] retrieval fitted: Swa_Ken (train 2070, val 518)
+
+=== EXP-R0-1: top-1 copy — char vs hybrid(RRF char+word) ===
+subset    n_val    char_R1  hybrid_R1    char_RL  hybrid_RL
+Aka_Gha    1114     0.3843     0.3865     0.2183     0.2207
+Eng_Eth     564     0.5572     0.5663     0.5263     0.5344
+Eng_Gha    1104     0.3384     0.3369     0.2069     0.2100
+Eng_Ken     390     0.6257     0.5896     0.5758     0.5341
+Eng_Uga    1688     0.5747     0.5418     0.5183     0.4781
+Lug_Uga     846     0.5377     0.5021     0.4994     0.4603
+Swa_Ken     518     0.6085     0.5831     0.5648     0.5362
+  weighted char_R1: 0.4981
+  weighted hybrid_R1: 0.4809
+  weighted char_RL: 0.4150
+  weighted hybrid_RL: 0.3955
+[11:58:04] EXP-R0-1 decision: retriever = char (gain -0.0171, worst drop 0.0360)
+[11:58:47] EXP-R0-2 k1_R1: weighted R1 0.4981 | RL 0.4150
+[12:01:14] EXP-R0-2 k3_R1: weighted R1 0.4849 | RL 0.3945
+[12:05:39] EXP-R0-2 k5_R1: weighted R1 0.4802 | RL 0.3869
+[12:23:59] EXP-R0-2 k10_R1: weighted R1 0.4720 | RL 0.3755
+[12:24:46] EXP-R0-2 k1_RL: weighted R1 0.4981 | RL 0.4150
+[12:25:06] EXP-R0-2 k3_RL: weighted R1 0.4834 | RL 0.3953
+[12:25:25] EXP-R0-2 k5_RL: weighted R1 0.4797 | RL 0.3902
+[12:25:44] EXP-R0-2 k10_RL: weighted R1 0.4666 | RL 0.3763
+[12:25:44] EXP-R0-2 decision [TargetR1F1]: k1_R1 (top-1 0.4981 -> best 0.4981, adopted=False)
+[12:25:44] EXP-R0-2 decision [TargetRLF1]: k1_RL (top-1 0.4150 -> best 0.4150, adopted=False)
+
+=== EXP-R0-3 [TargetR1F1]: retrieval vs model (R1) ===
+subset    n_val  retrieval      model     routed
+Aka_Gha    1114     0.3843        nan     0.3843
+Eng_Eth     564     0.5572     0.5441     0.5572
+Eng_Gha    1104     0.3384     0.4567     0.4567
+Eng_Ken     390     0.6257     0.4615     0.6257
+Eng_Uga    1688     0.5747     0.4917     0.5747
+Lug_Uga     846     0.5377     0.2260     0.5377
+Swa_Ken     518     0.6085     0.3448     0.6085
+  weighted retrieval: 0.4981
+  weighted model: nan
+  weighted routed: 0.5191
+[12:26:52] EXP-R0-3 [TargetR1F1] tau=0.3: weighted R1 0.5205 (tau=0: 0.5191)
+[12:27:10] EXP-R0-3 [TargetR1F1] tau=0.4: weighted R1 0.5213 (tau=0: 0.5191)
+[12:27:27] EXP-R0-3 [TargetR1F1] tau=0.5: weighted R1 0.5145 (tau=0: 0.5191)
+[12:27:27] EXP-R0-3 decision [TargetR1F1]: tau=0.4, final weighted val R1 = 0.5213
+
+=== EXP-R0-3 [TargetRLF1]: retrieval vs model (RL) ===
+subset    n_val  retrieval      model     routed
+Aka_Gha    1114     0.2183        nan     0.2183
+Eng_Eth     564     0.5263     0.4976     0.5263
+Eng_Gha    1104     0.2069     0.2767     0.2767
+Eng_Ken     390     0.5758     0.3588     0.5758
+Eng_Uga    1688     0.5183     0.4051     0.5183
+Lug_Uga     846     0.4994     0.1512     0.4994
+Swa_Ken     518     0.5648     0.2281     0.5648
+  weighted retrieval: 0.4150
+  weighted model: nan
+  weighted routed: 0.4274
+[12:28:34] EXP-R0-3 [TargetRLF1] tau=0.3: weighted RL 0.4284 (tau=0: 0.4274)
+[12:28:52] EXP-R0-3 [TargetRLF1] tau=0.4: weighted RL 0.4274 (tau=0: 0.4274)
+[12:29:10] EXP-R0-3 [TargetRLF1] tau=0.5: weighted RL 0.4168 (tau=0: 0.4274)
+[12:29:10] EXP-R0-3 decision [TargetRLF1]: tau=0.0, final weighted val RL = 0.4274
+[12:29:10] EXP-R0-4: test-side retrieval + assembly
+[12:29:11]   test subset done: Aka_Gha (n=492, route R1=retrieval, RL=retrieval)
+[12:29:11]   test subset done: Eng_Eth (n=60, route R1=retrieval, RL=retrieval)
+[12:29:12]   test subset done: Eng_Gha (n=491, route R1=model, RL=model)
+[12:29:13]   test subset done: Eng_Ken (n=167, route R1=retrieval, RL=retrieval)
+[12:29:14]   test subset done: Eng_Uga (n=744, route R1=retrieval, RL=retrieval)
+[12:29:14]   test subset done: Lug_Uga (n=374, route R1=retrieval, RL=retrieval)
+[12:29:14]   test subset done: Swa_Ken (n=229, route R1=retrieval, RL=retrieval)
+
+=== AUDIT ===
+rows: 2618 (expected 2618)
+ID order matches SampleSubmission: True
+empty/NaN cells: 0
+TargetR1F1 rows with <3 words: 1
+per-subset test counts: {'Eng_Uga': 744, 'Aka_Gha': 492, 'Eng_Gha': 491, 'Lug_Uga': 374, 'Swa_Ken': 229, 'Eng_Ken': 167, 'Amh_Eth': 61, 'Eng_Eth': 60}
+duplicate TargetR1F1 answers (expected with kNN-copy): 460
+AUDIT PASSED
+
+Final weighted val: R1(TargetR1F1)=0.5213  RL(TargetRLF1)=0.4274
+(LB-best comparators: R1F1 0.3872, RLF1 0.2767; Judge column untouched at 0.6922)
+
+Outputs in C:\Users\Amogh Shukla\Downloads\multilingual_qna\stage0_retrieval\outputs:
+  submission_stage0_retrieval.csv
+  decisions.json
+  audit_report.txt
+[12:29:16] done in 1980s

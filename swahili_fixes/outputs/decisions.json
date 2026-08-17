@@ -1,0 +1,15 @@
+{
+  "subsets": {
+    "Swa_Ken": {
+      "char_R1": 0.6756,
+      "char_RL": 0.6397,
+      "dense_native_R1": 0.851,
+      "dense_pivot_R1": 0.8744,
+      "chosen_variant": "pivot",
+      "source": "dense",
+      "dense_gain_over_char": 0.1988
+    }
+  },
+  "adopt_min_gain": 0.005,
+  "adopt_max_drop": 0.01
+}

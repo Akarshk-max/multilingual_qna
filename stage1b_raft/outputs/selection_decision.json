@@ -1,0 +1,89 @@
+{
+  "K": 3,
+  "adopt_min_gain": 0.005,
+  "use_qemb_feature": true,
+  "TargetR1": {
+    "winner": "ranker",
+    "gain_vs_top1": 0.0246,
+    "top1_weighted": 0.6264,
+    "all": {
+      "mbr_rouge": {
+        "weighted_gain": -0.0156,
+        "worst_subset_drop": 0.1389,
+        "passes": false
+      },
+      "mbr_dense": {
+        "weighted_gain": -0.0176,
+        "worst_subset_drop": 0.1514,
+        "passes": false
+      },
+      "ranker": {
+        "weighted_gain": 0.0246,
+        "worst_subset_drop": 0.0059,
+        "passes": true
+      },
+      "gap0.005": {
+        "weighted_gain": 0.0063,
+        "worst_subset_drop": -0.0007,
+        "passes": true
+      },
+      "gap0.01": {
+        "weighted_gain": 0.0078,
+        "worst_subset_drop": 0.0012,
+        "passes": true
+      },
+      "gap0.02": {
+        "weighted_gain": 0.0082,
+        "worst_subset_drop": 0.0059,
+        "passes": true
+      },
+      "gap0.04": {
+        "weighted_gain": 0.0072,
+        "worst_subset_drop": 0.0303,
+        "passes": false
+      }
+    }
+  },
+  "TargetRL": {
+    "winner": "ranker",
+    "gain_vs_top1": 0.0261,
+    "top1_weighted": 0.5612,
+    "all": {
+      "mbr_rouge": {
+        "weighted_gain": -0.023,
+        "worst_subset_drop": 0.1884,
+        "passes": false
+      },
+      "mbr_dense": {
+        "weighted_gain": -0.0213,
+        "worst_subset_drop": 0.1824,
+        "passes": false
+      },
+      "ranker": {
+        "weighted_gain": 0.0261,
+        "worst_subset_drop": -0.006,
+        "passes": true
+      },
+      "gap0.005": {
+        "weighted_gain": 0.0064,
+        "worst_subset_drop": -0.0003,
+        "passes": true
+      },
+      "gap0.01": {
+        "weighted_gain": 0.0082,
+        "worst_subset_drop": 0.0016,
+        "passes": true
+      },
+      "gap0.02": {
+        "weighted_gain": 0.008,
+        "worst_subset_drop": 0.0089,
+        "passes": true
+      },
+      "gap0.04": {
+        "weighted_gain": 0.0069,
+        "worst_subset_drop": 0.038,
+        "passes": false
+      }
+    }
+  }
+}

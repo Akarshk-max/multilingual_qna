@@ -1,0 +1,63 @@
+{
+  "smoke": false,
+  "judge_only_subsets": [
+    "Amh_Eth"
+  ],
+  "EXP-R0-1": {
+    "retriever": "char",
+    "weighted_R1_gain": -0.0171,
+    "worst_subset_drop": 0.036
+  },
+  "EXP-R0-2": {
+    "TargetR1F1": {
+      "selection": "k1_R1",
+      "top1_weighted": 0.4981,
+      "best_weighted": 0.4981,
+      "consensus_adopted": false
+    },
+    "TargetRLF1": {
+      "selection": "k1_RL",
+      "top1_weighted": 0.415,
+      "best_weighted": 0.415,
+      "consensus_adopted": false
+    }
+  },
+  "EXP-R0-3": {
+    "TargetR1F1": {
+      "routing": {
+        "Aka_Gha": "retrieval",
+        "Eng_Eth": "retrieval",
+        "Eng_Gha": "model",
+        "Eng_Ken": "retrieval",
+        "Eng_Uga": "retrieval",
+        "Lug_Uga": "retrieval",
+        "Swa_Ken": "retrieval"
+      },
+      "tau": 0.4,
+      "weighted_val": 0.5213,
+      "note": "Aka_Gha has no per-row model val preds -> retrieval, no fallback"
+    },
+    "TargetRLF1": {
+      "routing": {
+        "Aka_Gha": "retrieval",
+        "Eng_Eth": "retrieval",
+        "Eng_Gha": "model",
+        "Eng_Ken": "retrieval",
+        "Eng_Uga": "retrieval",
+        "Lug_Uga": "retrieval",
+        "Swa_Ken": "retrieval"
+      },
+      "tau": 0.0,
+      "weighted_val": 0.4274,
+      "note": "Aka_Gha has no per-row model val preds -> retrieval, no fallback"
+    }
+  },
+  "EXP-R0-4": {
+    "file": "submission_stage0_retrieval.csv",
+    "audit_passed": true,
+    "final_weighted_val": {
+      "TargetR1F1": 0.5213,
+      "TargetRLF1": 0.4274
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "subsets": {
+    "Aka_Gha": {
+      "char_R1": 0.3863,
+      "dense_native_R1": 0.3872,
+      "dense_pivot_R1": 0.4015,
+      "chosen_variant": "pivot",
+      "source": "dense",
+      "dense_gain_over_char": 0.0152
+    }
+  },
+  "adopt_min_gain": 0.005,
+  "adopt_max_drop": 0.01
+}

@@ -1,0 +1,7 @@
+rows: 2618 (expected 2618)
+ID order matches SampleSubmission: True
+empty/NaN cells: 0
+TargetR1F1 rows with <3 words: 1
+per-subset test counts: {'Eng_Uga': 744, 'Aka_Gha': 492, 'Eng_Gha': 491, 'Lug_Uga': 374, 'Swa_Ken': 229, 'Eng_Ken': 167, 'Amh_Eth': 61, 'Eng_Eth': 60}
+duplicate TargetR1F1 answers (expected with kNN-copy): 460
+AUDIT PASSED

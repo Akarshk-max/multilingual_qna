@@ -1,0 +1,49 @@
+# ---- Competition data (NOT redistributable) ----
+src/data/
+stage0_retrieval/data/
+notebooks/sft_data/
+swahili_fixes/swahili_csvs/
+*_docx/
+*.docx
+Train.csv
+Val.csv
+Test.csv
+SampleSubmission.csv
+
+# ---- Derived data artifacts (contain question/answer text) ----
+submissions/
+neighbors_*.csv
+labels_*.csv
+*_raft.csv
+test_selected.csv
+*_translated*.csv
+answer_evolution*.csv
+val_predictions*.csv
+test_predictions*.csv
+submission*.csv
+exemplar_audit.csv
+
+# ---- Embedding caches & model weights ----
+*.npy
+*.safetensors
+*.bin
+*.zip
+lora_*_outputs/
+emb_cache/
+
+# ---- Personal / unrelated ----
+*.pdf
+chat_log*.txt
+Untitled.txt
+learning_resources/
+chapters/
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env

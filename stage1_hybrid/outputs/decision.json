@@ -1,0 +1,34 @@
+{
+  "baseline_char_weighted_R1": 0.5074,
+  "smoke": false,
+  "arms": {
+    "bm25": {
+      "weighted_R1_gain": 0.0016,
+      "worst_subset_drop": 0.0152,
+      "passes_criteria": false
+    },
+    "dense": {
+      "weighted_R1_gain": 0.1189,
+      "worst_subset_drop": -0.028,
+      "passes_criteria": true
+    },
+    "rrf_dc": {
+      "weighted_R1_gain": 0.0679,
+      "worst_subset_drop": -0.0232,
+      "passes_criteria": true
+    },
+    "rrf_dcb": {
+      "weighted_R1_gain": 0.0562,
+      "worst_subset_drop": -0.0168,
+      "passes_criteria": true
+    }
+  },
+  "winner": "dense",
+  "oracle3_weighted_R1": {
+    "char": 0.628,
+    "bm25": 0.6206,
+    "dense": 0.7153,
+    "rrf_dc": 0.693,
+    "rrf_dcb": 0.6796
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "MIN_QUALITY_SIM": 0.4,
+  "K_TARGET": 3,
+  "by_split_subset": {
+    "test/Eng_Eth": {
+      "n": 60,
+      "mean_k": 3.0,
+      "k_hist": {
+        "3": 60
+      },
+      "pct_k0": 0.0,
+      "pct_k_lt3": 0.0
+    },
+    "test/Eng_Gha": {
+      "n": 491,
+      "mean_k": 3.0,
+      "k_hist": {
+        "3": 491
+      },
+      "pct_k0": 0.0,
+      "pct_k_lt3": 0.0
+    },
+    "test/Eng_Ken": {
+      "n": 167,
+      "mean_k": 3.0,
+      "k_hist": {
+        "3": 167
+      },
+      "pct_k0": 0.0,
+      "pct_k_lt3": 0.0
+    },
+    "test/Eng_Uga": {
+      "n": 744,
+      "mean_k": 2.801,
+      "k_hist": {
+        "1": 33,
+        "2": 82,
+        "3": 629
+      },
+      "pct_k0": 0.0,
+      "pct_k_lt3": 0.1546
+    },
+    "train/Eng_Eth": {
+      "n": 3915,
+      "mean_k": 2.998,
+      "k_hist": {
+        "1": 1,
+        "2": 7,
+        "3": 3907
+      },
+      "pct_k0": 0.0,
+      "pct_k_lt3": 0.002
+    },
+    "train/Eng_Gha": {
+      "n": 4443,
+      "mean_k": 3.0,
+      "k_hist": {
+        "3": 4443
+      },
+      "pct_k0": 0.0,
+      "pct_k_lt3": 0.0
+    },
+    "train/Eng_Ken": {
+      "n": 2080,
+      "mean_k": 3.0,
+      "k_hist": {
+        "3": 2080
+      },
+      "pct_k0": 0.0,
+      "pct_k_lt3": 0.0
+    },
+    "train/Eng_Uga": {
+      "n": 7624,
+      "mean_k": 2.818,
+      "k_hist": {
+        "1": 297,
+        "2": 791,
+        "3": 6536
+      },
+      "pct_k0": 0.0,
+      "pct_k_lt3": 0.1427
+    },
+    "val/Eng_Eth": {
+      "n": 564,
+      "mean_k": 2.998,
+      "k_hist": {
+        "2": 1,
+        "3": 563
+      },
+      "pct_k0": 0.0,
+      "pct_k_lt3": 0.0018
+    },
+    "val/Eng_Gha": {
+      "n": 1104,
+      "mean_k": 3.0,
+      "k_hist": {
+        "3": 1104
+      },
+      "pct_k0": 0.0,
+      "pct_k_lt3": 0.0
+    },
+    "val/Eng_Ken": {
+      "n": 390,
+      "mean_k": 3.0,
+      "k_hist": {
+        "3": 390
+      },
+      "pct_k0": 0.0,
+      "pct_k_lt3": 0.0
+    },
+    "val/Eng_Uga": {
+      "n": 1688,
+      "mean_k": 2.806,
+      "k_hist": {
+        "1": 68,
+        "2": 192,
+        "3": 1428
+      },
+      "pct_k0": 0.0,
+      "pct_k_lt3": 0.154
+    }
+  }
+}
